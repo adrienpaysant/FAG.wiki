@@ -1,3 +1,3 @@
 # First Step :  Random Assignment
 
-[[data/randomAssignmentExemple.PNG]]
+[[data/randomAssignmentExemple.png]]
